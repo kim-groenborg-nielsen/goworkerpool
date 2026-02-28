@@ -1,0 +1,46 @@
+# Go build artifacts
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Binaries for programs and plugins
+/bin/
+/build/
+/dist/
+
+# Dependency directory (remove the comment if you use vendor)
+/vendor/
+
+# Go workspace and module files
+go.work
+go.work.sum
+
+# Editor directories and files
+.vscode/
+.idea/
+*.iml
+
+# macOS
+.DS_Store
+
+# Environment files
+.env
+
+# Coverage and profiling
+coverage.out
+profile.out
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# Logs
+*.log
+
+# Keep for local examples
+# /cmd/example/example
+
